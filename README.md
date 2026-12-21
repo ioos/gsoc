@@ -2,6 +2,9 @@
 
 <img src="img/GSoC-logo-horizontal.svg" alt="Google Summer of Code logo" width="300" style="padding-right: 50px; vertical-align: middle">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="img/IOOS_Emblem_Tertiary_A_RGB.jpg" alt="IOOS logo" width="300" style="vertical-align: middle">
 
+## WE WILL NOT BE PARTICIPATING IN GOOGLE SUMMER OF CODE 2027
+
+<!--
 ### GSoC 2026 Project Ideas Needed!
 
 IOOS is looking for new project ideas for [GSoC 2026](https://summerofcode.withgoogle.com)!  GSoC Organization applications are due **February 3, 2026** - we need a strong list of projects and mentors by this deadline to reapply for this year.  If you are interested in mentoring a GSoC contributor this year, please submit your project idea below:
@@ -22,7 +25,7 @@ Further questions about the GSoC mentoring experience can be directed to:
 - **Contributor Proposal Template:** https://github.com/ioos/gsoc/blob/main/proposal-template.md
 
 **Note to students:** Google will announce accepted organizations on Feb 19, 2026.  Please hold off on contributing any to any of our project ideas until we know whether we've been accepted or not for this year.
-
+-->
 ### About U.S. IOOS&reg; - Eyes on the Ocean, Coasts, and Great Lakes&trade;
 
 #### Our Mission
@@ -47,6 +50,7 @@ IOOS has participated as a GSoC mentoring organization for several years.  Follo
 
 |**Year**|**GSoC Organization Pages**|**GSoC Student Project Results Pages**|  **Project Ideas List** |
 |------------|---------------|---------|---------|
+| **2026** | [2026 IOOS GSoC Organization](https://summerofcode.withgoogle.com/programs/2026/organizations/ioos) | [2026 Project Results](https://github.com/ioos/gsoc/blob/main/2026/project-results.md) | [2026 Project Ideas](https://github.com/ioos/gsoc/blob/main/2026/ideas-list.md)
 | **2025** | [2025 IOOS GSoC Organization](https://summerofcode.withgoogle.com/programs/2025/organizations/ioos) | [2025 Project Results](https://github.com/ioos/gsoc/blob/main/2025/project-results.md) | [2025 Project Ideas](https://github.com/ioos/gsoc/blob/main/2025/ideas-list.md)
 | **2024** | [2024 IOOS GSoC Organization](https://summerofcode.withgoogle.com/programs/2024/organizations/ioos) | [2024 Project Results](https://github.com/ioos/gsoc/blob/main/2024/project-results.md) | [2024 Project Ideas](https://github.com/ioos/gsoc/blob/main/2024/ideas-list.md)
 | **2022** | [2022 IOOS GSoC Organization](https://summerofcode.withgoogle.com/programs/2022/organizations/ioos) | [2022 Project Results](https://github.com/ioos/gsoc/blob/main/2022/project-results.md) | [2022 Project Ideas](https://github.com/ioos/gsoc/blob/main/2022/ideas-list.md)
